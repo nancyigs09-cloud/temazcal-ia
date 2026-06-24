@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temazcal - Ceremonia de San Juan</title>
+    
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Supabase SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header class="navbar">
+        <div class="nav-logo">TEMAZCAL</div>
+        <nav class="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#ceremonia">La Ceremonia</a>
+            <a href="#requisitos">Requisitos</a>
+            <a href="#ubicacion">Ubicación</a>
+            <a href="#registro" class="nav-btn">Registrarse</a>
+        </nav>
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tagline fade-in">TRADICIÓN ANCESTRAL EN MISANTLA</p>
+            <h1 class="fade-in">Ceremonia de <span class="accent">San Juan</span></h1>
+            <p class="hero-date fade-in">24 de Junio • 6:00 PM</p>
+            <div class="hero-actions fade-in">
+                <a href="#ceremonia" class="btn-outline">Descubrir Ritual</a>
+                <a href="#registro" class="btn-solid">Reservar Lugar</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        
+        <!-- Sección de Significado -->
+        <section class="section-info" id="ceremonia">
+            <div class="info-content">
+                <div class="text-block fade-up">
+                    <span class="eyebrow">Significado de la Ceremonia</span>
+                    <h2 class="section-heading">Ritual de Fuego, Agua y Renovación</h2>
+                    <p>La ceremonia de San Juan es un ritual ancestral que celebra la fuerza del sol, el fuego purificador y el agua sagrada.</p>
+                    <p>Es un momento de agradecimiento, limpieza y renovación espiritual, diseñado para soltar lo que ya no nos sirve y abrir el corazón a nuevas bendiciones.</p>
+                    <blockquote class="ceremony-quote">
+                        "Ven a conectar con la magia, el fuego y el corazón. Una noche para honrar la vida y renacer en luz."
+                    </blockquote>
+                </div>
+                <div class="image-gallery fade-up">
+                    <div class="gallery-item item-1">
+                        <img src="https://i.pinimg.com/236x/f8/d2/7c/f8d27c54818ddb8d3f2b9dcb4bd6993b.jpg" alt="Bosque sagrado y naturaleza">
+                    </div>
+                    <div class="gallery-item item-2">
+                        <img src="https://images.stockcake.com/public/5/3/c/53c7fe8d-c1d5-4dbf-92d4-0f6c1b171dd0_large/mystical-forest-light-stockcake.jpg" alt="Fuego ceremonial ritual">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detalles Rápidos -->
+        <section class="quick-details fade-up">
+            <div class="detail-item">
+                <div class="icon-box"><i class="fa-regular fa-clock"></i></div>
+                <div class="detail-text">
+                    <h3>Horario</h3>
+                    <p>6:00 PM</p>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="icon-box"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                <div class="detail-text">
+                    <h3>Aporte</h3>
+                    <p>$50</p>
+                    <span>Recuperación</span>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="icon-box"><i class="fa-solid fa-shirt"></i></div>
+                <div class="detail-text">
+                    <h3>Vestuario</h3>
+                    <p>Blanco</p>
+                    <span>Sugerido</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Requisitos Interactivos -->
+        <section class="section-requirements" id="requisitos">
+            <h2 class="center-heading">¿Qué debes traer?</h2>
+            <div class="requirements-grid">
+                <div class="req-card fade-up">
+                    <div class="req-image">
+                        <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?q=80&w=600" alt="Fruta fresca para compartir">
+                    </div>
+                    <div class="req-info">
+                        <h3>Agua y Fruta</h3>
+                        <p>Traer agua en botella o garrafón para ser bendecida y fruta para compartir con la comunidad.</p>
+                    </div>
+                </div>
+                <div class="req-card fade-up">
+                    <div class="req-image">
+                        <img src="https://www.amosdecasa.com/static/media/images/articulos/como-cambiar-la-ropa-de-temporada-paso-a-paso.jpg" alt="Ropa blanca ceremonial">
+                    </div>
+                    <div class="req-info">
+                        <h3>Ropa de Cambio</h3>
+                        <p>Indispensable llevar ropa extra y toalla para el proceso después del vapor.</p>
+                    </div>
+                </div>
+                <div class="req-card fade-up">
+                    <div class="req-image">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=600" alt="Meditación e intención">
+                    </div>
+                    <div class="req-info">
+                        <h3>Intención</h3>
+                        <p>Corazón abierto y disposición para la sanación en esta noche mágica.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ubicación y Mapa -->
+        <section class="section-location" id="ubicacion">
+            <div class="location-grid">
+                <div class="map-wrapper fade-up">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3744.041696011707!2d-96.8525!3d20.1069!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85daf12345678901%3A0xabcdef1234567890!2sMisantla%2C%20Ver.!5e0!3m2!1ses!2smx!4v1620000000000!5m2!1ses!2smx"
+                        allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="contact-details fade-up">
+                    <div class="venue-header">
+                        <h3>Tienda Naturista Hierba Buena</h3>
+                        <p>Calle Rojas, Misantla, Veracruz</p>
+                    </div>
+                    <div class="social-circles">
+                        <a href="https://www.facebook.com/" class="circle-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/" class="circle-btn"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/5212281234567" class="circle-btn wa"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    <div class="direct-info">
+                        <p><i class="fa-solid fa-phone"></i> +52 228 123 4567</p>
+                        <p><i class="fa-solid fa-envelope"></i> contacto@temazcal.mx</p>
+                    </div>
+                    <p class="footer-slogan">"Cuida tu cuerpo, sana tu mente y transforma tu vida."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulario de Registro -->
+        <section class="section-form fade-up" id="registro">
+            <div class="form-card">
+                <div class="form-header">
+                    <h2>Registro de Asistencia</h2>
+                    <p>Completa tus datos para confirmar tu lugar en la ceremonia.</p>
+                </div>
+                <div class="form-body">
+                    <div class="input-row">
+                        <div class="input-field">
+                            <label for="nombre">Nombre Completo</label>
+                            <input type="text" id="nombre" placeholder="Ana Martínez">
+                        </div>
+                        <div class="input-field">
+                            <label for="whatsapp">WhatsApp</label>
+                            <input type="tel" id="whatsapp" placeholder="2281234567">
+                        </div>
+                    </div>
+
+                    <div class="checkbox-area">
+                        <h3>¿Cumples con lo siguiente?</h3>
+                        <label class="custom-check">
+                            <input type="checkbox" id="fruta">
+                            <span class="checkmark"></span>
+                            <span class="check-label">Llevo Fruta y Agua de sabor para compartir.</span>
+                        </label>
+                        <label class="custom-check">
+                            <input type="checkbox" id="ropa">
+                            <span class="checkmark"></span>
+                            <span class="check-label">Llevo Ropa de cambio y Toalla para secarme.</span>
+                        </label>
+                    </div>
+
+                    <button class="btn-submit" onclick="agregar()">Confirmar Registro</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lista de Participantes -->
+        <section class="section-participants fade-up">
+            <h2 class="center-heading">Confirmados</h2>
+            <div id="contenedor" class="participants-grid"></div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>Tradición Ancestral Misantla • 2024</p>
+        <div class="footer-icons">
+            <i class="fa-solid fa-fire"></i>
+            <i class="fa-solid fa-droplet"></i>
+            <i class="fa-solid fa-wind"></i>
+            <i class="fa-solid fa-mountain"></i>
+        </div>
+    </footer>
+
+    <script>
+        // --- CONFIGURACIÓN DE SUPABASE ---
+
+        const SUPABASE_URL = 'https://nuavorwcxmmlvghhadrj.supabase.co';
+        const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im51YXZvcndjeG1tbHZnaGhhZHJqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMjk1MTcsImV4cCI6MjA5NzkwNTUxN30.w1kzo5ycIR_T6bxVd5tbOq_5OB6vUkQ1uqaGUGb7NG0';
+        const _supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+        let personas = [];
+
+        function clasificar(p){
+            // Regla 4: No marcó nada
+            if(!p.fruta && !p.ropa){
+                return {text:"Advertencia", cls:"danger", sub:"No es posible ingresar sin los requisitos básicos, te invitamos a qué cumplas con los requisitos."};
+            }
+            // Regla 3: Cumple todo
+            if(p.fruta && p.ropa){
+                return {text:"Felicitaciones", cls:"ok", sub:"¡Todo listo para sanar!"};
+            }
+            // Regla 2: Falta ropa/toalla (Prioridad)
+            if(!p.ropa){
+                return {text:"Obligatorio", cls:"danger", sub:"Indispensable llevar ropa de cambio."};
+            }
+            // Regla 1: Falta fruta/agua
+            if(!p.fruta){
+                return {text:"Sugerencia", cls:"warn", sub:"Te invitamos a compartir en la próxima."};
+            }
+        }
+
+        async function render(){
+            let cont = document.getElementById("contenedor");
+
+            // Consultar datos reales de Supabase
+            const { data, error } = await _supabase
+                .from('registros')
+                .select('*')
+                .order('created_at', { ascending: true });
+
+            if (error) {
+                console.error("Error al cargar participantes:", error);
+                return;
+            }
+
+            personas = data;
+            cont.innerHTML = "";
+
+            if(personas.length === 0){
+                cont.innerHTML = `<p class="empty-msg">Esperando los primeros registros...</p>`;
+                return;
+            }
+
+            personas.forEach((p, index)=>{
+                let res = clasificar(p);
+
+                let aportes = "";
+                if(p.fruta) aportes += `<span><i class="fa-solid fa-check"></i> Fruta y Agua</span>`;
+                if(p.ropa) aportes += `<span><i class="fa-solid fa-check"></i> Ropa y Toalla</span>`;
+
+                cont.innerHTML += `
+                <div class="p-card">
+                    <div class="p-header">
+                        <span class="p-index">#${index + 1}</span>
+                        <div class="badge ${res.cls}">${res.text}</div>
+                    </div>
+                    <h3>${p.nombre}</h3>
+                    <p class="p-phone"><i class="fa-solid fa-phone"></i> ${p.whatsapp}</p>
+                    <div class="p-extras" style="display: flex; gap: 10px; margin: 8px 0; font-size: 0.8rem; color: #d4a373; opacity: 0.9;">
+                        ${aportes}
+                    </div>
+                    <p class="p-note">${res.sub}</p>
+                </div>
+                `;
+            });
+        }
+
+        async function agregar(){
+            let nombre = document.getElementById("nombre").value;
+            let whatsapp = document.getElementById("whatsapp").value;
+            let fruta = document.getElementById("fruta").checked;
+            let ropa = document.getElementById("ropa").checked;
+
+            if(nombre.trim()=="" || whatsapp.trim()==""){
+                alert("Por favor, ingresa tu nombre y WhatsApp.");
+                return;
+            }
+
+            const btn = document.querySelector(".btn-submit");
+            btn.disabled = true;
+            btn.innerText = "Registrando...";
+
+            // Calculamos el estado y el mensaje antes de guardar
+            const res = clasificar({fruta, ropa});
+
+            // Insertar en la tabla 'registros' de Supabase
+            const { error } = await _supabase
+                .from('registros')
+                .insert([{
+                    nombre,
+                    whatsapp,
+                    fruta,
+                    ropa,
+                    estado: res.text,
+                    mensaje: res.sub
+                }]);
+
+            if (error) {
+                alert("Error al registrar: " + error.message);
+            } else {
+                // Reset formulario
+                document.getElementById("nombre").value = "";
+                document.getElementById("whatsapp").value = "";
+                document.getElementById("fruta").checked = false;
+                document.getElementById("ropa").checked = false;
+
+                // Recargar lista y scroll
+                await render();
+                document.getElementById("contenedor").scrollIntoView({ behavior: 'smooth' });
+            }
+
+            btn.disabled = false;
+            btn.innerText = "Confirmar Registro";
+        }
+
+        // Navbar Logic
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Carga inicial
+        render();
+    </script>
+</body>
+</html>
